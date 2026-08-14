@@ -4,12 +4,39 @@
     {
       "src": "server.js",
       "use": "@vercel/node"
+    },
+    {
+      "src": "public/**",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "/api/(.*)",
       "dest": "server.js"
+    },
+    {
+      "src": "/download/(.*)",
+      "dest": "server.js"
+    },
+    {
+      "src": "/invoice/(.*)",
+      "dest": "server.js"
+    },
+    {
+      "src": "/payment-success",
+      "dest": "server.js"
+    },
+    {
+      "src": "/payment-cancel",
+      "dest": "server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "public/index.html"
     }
-  ]
+  ],
+  "env": {
+    "VERCEL": "1"
+  }
 }

@@ -377,12 +377,4 @@ app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`\n╔══════════════════════════════════════════════╗`);
-  console.log(`║  🚀 Digital Store Pro v2.0 - LIVE            ║`);
-  console.log(`║  📍 http://0.0.0.0:${PORT}                      ║`);
-  console.log(`║  💳 PayPal: ${CONFIG.PAYPAL_EMAIL}    ║`);
-  console.log(`║  🔐 Admin password: ${CONFIG.ADMIN_PASSWORD}             ║`);
-  console.log(`║  📦 Products: ${Object.keys(CONFIG.PRODUCT_FILES).length} loaded                  ║`);
-  console.log(`╚══════════════════════════════════════════════╝\n`);
-});
+undefined
