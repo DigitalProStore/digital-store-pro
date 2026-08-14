@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: digital-store-pro
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+    disk:
+      name: store-data
+      mountPath: /app/data
+      sizeGB: 1

@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Products Store - Premium Templates & Tools</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-tab {
+            padding: 0.75rem 1.5rem;
+            background: white;
+            border: 2px solid #667eea;
+            color: #667eea;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .nav-tab:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        /* Store Section */
+        .hero {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .product-description {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .product-price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .buy-button {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .buy-button:hover {
+            opacity: 0.9;
+        }
+
+        /* Sales Agent Section */
+        .dashboard-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .dashboard-title {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .promotion-strategies {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1.5rem;
+        }
+
+        .strategy-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 4px solid #667eea;
+        }
+
+        .strategy-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #667eea;
+        }
+
+        /* Accountant Section */
+        .transactions-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .transactions-table th {
+            background: #667eea;
+            color: white;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        .transactions-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .transactions-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .status-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .status-completed {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .report-section {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1.5rem;
+        }
+
+        .report-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .report-row:last-child {
+            border-bottom: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #667eea;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: #999;
+        }
+
+        .paypal-info {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .paypal-info h3 {
+            color: #856404;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-tabs {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <div class="logo">🛍️ Digital Store Pro</div>
+            <div class="nav-tabs">
+                <button class="nav-tab active" onclick="showSection('store')">Store</button>
+                <button class="nav-tab" onclick="showSection('sales')">Sales Agent</button>
+                <button class="nav-tab" onclick="showSection('accountant')">Accountant</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Store Section -->
+        <div id="store" class="section active">
+            <div class="hero">
+                <h1>Premium Digital Products</h1>
+                <p>Instant download. Professional quality. Lifetime access.</p>
+                <p style="font-size: 1rem; color: #999;">All payments processed securely via PayPal</p>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+
+        <!-- Sales Agent Section -->
+        <div id="sales" class="section">
+            <div class="dashboard-card">
+                <h2 class="dashboard-title">📈 Sales Agent Dashboard</h2>
+                
+                <div class="paypal-info">
+                    <h3>💳 PayPal Account Connected</h3>
+                    <p><strong>Email:</strong> erreny928@gmail.com</p>
+                    <p>All payments are processed securely through your PayPal account.</p>
+                </div>
+
+                <div class="stats-grid" id="salesStats"></div>
+
+                <div class="promotion-strategies">
+                    <h3>🎯 Active Sales Strategies</h3>
+                    <div id="strategiesList"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accountant Section -->
+        <div id="accountant" class="section">
+            <div class="dashboard-card">
+                <h2 class="dashboard-title">📊 Accountant Agent Dashboard</h2>
+                
+                <div class="stats-grid" id="accountantStats"></div>
+
+                <div class="dashboard-card" style="margin-top: 2rem; background: #f8f9fa;">
+                    <h3 style="margin-bottom: 1rem;">💰 Financial Summary Report</h3>
+                    <div id="financialReport"></div>
+                </div>
+
+                <div class="dashboard-card" style="margin-top: 2rem;">
+                    <h3 style="margin-bottom: 1rem;">📝 Transaction Journal</h3>
+                    <div id="transactionsList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Product Database
+        const products = [
+            {
+                id: 1,
+                icon: '📄',
+                title: 'Professional Resume Templates',
+                description: '10+ modern, ATS-friendly resume templates. Perfect for job seekers. Includes Word & PDF formats.',
+                price: 19.99
+            },
+            {
+                id: 2,
+                icon: '📱',
+                title: 'Social Media Content Calendar',
+                description: 'Complete 365-day content planning system for Instagram, Facebook, Twitter & LinkedIn.',
+                price: 14.99
+            },
+            {
+                id: 3,
+                icon: '💰',
+                title: 'Personal Budget Planner',
+                description: 'Comprehensive Excel spreadsheet with automatic calculations. Track income, expenses & savings goals.',
+                price: 9.99
+            },
+            {
+                id: 4,
+                icon: '🚀',
+                title: 'Small Business Marketing Kit',
+                description: 'Email templates, social media posts, business plan templates & marketing strategy guide.',
+                price: 29.99
+            },
+            {
+                id: 5,
+                icon: '🍽️',
+                title: 'Meal Prep & Grocery Planner',
+                description: 'Weekly meal planning system with auto-generated grocery lists. Healthy recipes included.',
+                price: 12.99
+            },
+            {
+                id: 6,
+                icon: '💍',
+                title: 'Wedding Planning Bundle',
+                description: 'Complete wedding checklist, budget tracker, guest list manager & timeline planner.',
+                price: 24.99
+            },
+            {
+                id: 7,
+                icon: '💪',
+                title: 'Fitness Tracker & Workout Log',
+                description: 'Track workouts, nutrition, progress photos & measurements. Includes 50+ workout plans.',
+                price: 9.99
+            },
+            {
+                id: 8,
+                icon: '📸',
+                title: 'Photography Lightroom Presets',
+                description: '25 professional Lightroom presets for portrait, landscape & wedding photography.',
+                price: 19.99
+            }
+        ];
+
+        // Initialize transactions from localStorage
+        let transactions = JSON.parse(localStorage.getItem('transactions') || '[]');
+
+        // PayPal Configuration
+        const PAYPAL_EMAIL = 'erreny928@gmail.com';
+
+        // Render Products
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = products.map(product => `
+                <div class="product-card">
+                    <div class="product-icon">${product.icon}</div>
+                    <div class="product-title">${product.title}</div>
+                    <div class="product-description">${product.description}</div>
+                    <div class="product-price">$${product.price.toFixed(2)}</div>
+                    <button class="buy-button" onclick="handlePurchase(${product.id})">
+                        Buy Now with PayPal
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // Handle Purchase
+        function handlePurchase(productId) {
+            const product = products.find(p => p.id === productId);
+            
+            // Create PayPal payment URL
+            const paypalUrl = `https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=${encodeURIComponent(PAYPAL_EMAIL)}&item_name=${encodeURIComponent(product.title)}&amount=${product.price}&currency_code=USD&return=${encodeURIComponent(window.location.href)}&cancel_return=${encodeURIComponent(window.location.href)}`;
+            
+            // Record transaction
+            const transaction = {
+                id: Date.now(),
+                productId: product.id,
+                productTitle: product.title,
+                amount: product.price,
+                date: new Date().toISOString(),
+                status: 'pending',
+                paypalEmail: PAYPAL_EMAIL
+            };
+            
+            transactions.push(transaction);
+            localStorage.setItem('transactions', JSON.stringify(transactions));
+            
+            // Open PayPal
+            window.open(paypalUrl, '_blank');
+            
+            alert(`Redirecting to PayPal to complete your purchase of "${product.title}" for $${product.price.toFixed(2)}\n\nAfter payment, the transaction will be recorded in your Accountant dashboard.`);
+        }
+
+        // Sales Agent Dashboard
+        function renderSalesDashboard() {
+            const totalSales = transactions.filter(t => t.status === 'completed').length;
+            const pendingSales = transactions.filter(t => t.status === 'pending').length;
+            const totalRevenue = transactions
+                .filter(t => t.status === 'completed')
+                .reduce((sum, t) => sum + t.amount, 0);
+            
+            const topProduct = getTopProduct();
+
+            const stats = document.getElementById('salesStats');
+            stats.innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-value">${totalSales}</div>
+                    <div class="stat-label">Completed Sales</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${pendingSales}</div>
+                    <div class="stat-label">Pending Sales</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">$${totalRevenue.toFixed(2)}</div>
+                    <div class="stat-label">Total Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${topProduct}</div>
+                    <div class="stat-label">Top Product</div>
+                </div>
+            `;
+
+            const strategies = [
+                {
+                    title: '🔥 Limited-Time Offers',
+                    description: 'Create urgency with 24-hour flash sales on best-selling products'
+                },
+                {
+                    title: '📧 Email Marketing',
+                    description: 'Send targeted promotions to past customers with exclusive discounts'
+                },
+                {
+                    title: '🎁 Bundle Deals',
+                    description: 'Offer 20% off when customers purchase 3+ products together'
+                },
+                {
+                    title: '📱 Social Media Push',
+                    description: 'Share customer testimonials and product demos on Instagram & TikTok'
+                },
+                {
+                    title: '🔄 Upsell Opportunities',
+                    description: 'Recommend premium products after purchase completion'
+                }
+            ];
+
+            const strategiesList = document.getElementById('strategiesList');
+            strategiesList.innerHTML = strategies.map(s => `
+                <div class="strategy-item">
+                    <div class="strategy-title">${s.title}</div>
+                    <div>${s.description}</div>
+                </div>
+            `).join('');
+        }
+
+        function getTopProduct() {
+            const productSales = {};
+            transactions.filter(t => t.status === 'completed').forEach(t => {
+                productSales[t.productTitle] = (productSales[t.productTitle] || 0) + 1;
+            });
+            
+            const top = Object.entries(productSales).sort((a, b) => b[1] - a[1])[0];
+            return top ? top[0].split(' ').slice(0, 2).join(' ') : 'N/A';
+        }
+
+        // Accountant Dashboard
+        function renderAccountantDashboard() {
+            const completedTx = transactions.filter(t => t.status === 'completed');
+            const pendingTx = transactions.filter(t => t.status === 'pending');
+            
+            const totalRevenue = completedTx.reduce((sum, t) => sum + t.amount, 0);
+            const pendingRevenue = pendingTx.reduce((sum, t) => sum + t.amount, 0);
+            const totalTransactions = transactions.length;
+            const avgOrderValue = completedTx.length > 0 ? totalRevenue / completedTx.length : 0;
+
+            const stats = document.getElementById('accountantStats');
+            stats.innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-value">$${totalRevenue.toFixed(2)}</div>
+                    <div class="stat-label">Total Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">$${pendingRevenue.toFixed(2)}</div>
+                    <div class="stat-label">Pending Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${totalTransactions}</div>
+                    <div class="stat-label">Total Transactions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">$${avgOrderValue.toFixed(2)}</div>
+                    <div class="stat-label">Avg Order Value</div>
+                </div>
+            `;
+
+            // Financial Report
+            const report = document.getElementById('financialReport');
+            report.innerHTML = `
+                <div class="report-row">
+                    <span>Gross Sales (Completed)</span>
+                    <span>$${totalRevenue.toFixed(2)}</span>
+                </div>
+                <div class="report-row">
+                    <span>PayPal Fees (est. 2.9% + $0.30)</span>
+                    <span>-$${(totalRevenue * 0.029 + completedTx.length * 0.30).toFixed(2)}</span>
+                </div>
+                <div class="report-row">
+                    <span>Net Revenue</span>
+                    <span>$${(totalRevenue - (totalRevenue * 0.029 + completedTx.length * 0.30)).toFixed(2)}</span>
+                </div>
+            `;
+
+            // Transactions List
+            const transactionsList = document.getElementById('transactionsList');
+            if (transactions.length === 0) {
+                transactionsList.innerHTML = '<div class="empty-state">No transactions yet. Start selling to see your journal here!</div>';
+            } else {
+                transactionsList.innerHTML = `
+                    <table class="transactions-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Product</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${transactions.slice().reverse().map(t => `
+                                <tr>
+                                    <td>${new Date(t.date).toLocaleDateString()}</td>
+                                    <td>${t.productTitle}</td>
+                                    <td>$${t.amount.toFixed(2)}</td>
+                                    <td><span class="status-badge status-${t.status}">${t.status}</span></td>
+                                    <td>
+                                        ${t.status === 'pending' ? 
+                                            `<button onclick="markCompleted(${t.id})" style="padding: 0.5rem 1rem; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer;">Mark Complete</button>` : 
+                                            '—'}
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                `;
+            }
+        }
+
+        function markCompleted(transactionId) {
+            const tx = transactions.find(t => t.id === transactionId);
+            if (tx) {
+                tx.status = 'completed';
+                localStorage.setItem('transactions', JSON.stringify(transactions));
+                renderAccountantDashboard();
+                renderSalesDashboard();
+            }
+        }
+
+        // Navigation
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+            
+            document.getElementById(sectionId).classList.add('active');
+            event.target.classList.add('active');
+
+            if (sectionId === 'sales') renderSalesDashboard();
+            if (sectionId === 'accountant') renderAccountantDashboard();
+        }
+
+        // Initialize
+        renderProducts();
+        renderSalesDashboard();
+        renderAccountantDashboard();
+    </script>
+</body>
+</html>

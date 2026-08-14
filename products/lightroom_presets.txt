@@ -1,0 +1,148 @@
+═══════════════════════════════════════════════════════════════════
+     PHOTOGRAPHY LIGHTROOM PRESETS
+     25 Professional Presets Collection
+     Digital Store Pro | erreny928@gmail.com
+═══════════════════════════════════════════════════════════════════
+
+Thank you for your purchase! These presets will transform your
+photos in one click.
+
+───────────────────────────────────────────────────────────────────
+📸 PRESET COLLECTION (25 Presets)
+───────────────────────────────────────────────────────────────────
+
+PORTRAIT PRESETS (5):
+1. "Golden Hour Glow" - Warm, soft tones. Best for outdoor portraits
+   during golden hour. Boosts warmth +20, exposure +0.3, clarity -10.
+
+2. "Moody Portrait" - Dark, dramatic look. Lowers highlights -30,
+   increases contrast +15, adds slight vignette, cools shadows.
+
+3. "Clean & Bright" - Light, airy feel. Lifts shadows +40, whites +20,
+   desaturates slightly. Perfect for lifestyle portraits.
+
+4. "Film Portrait" - Analog film simulation. Adds grain, fades blacks,
+   shifts greens toward teal. Nostalgic, vintage vibe.
+
+5. "Studio Pro" - Sharp, clean, professional. Moderate contrast,
+   enhanced clarity, neutral tones. Ideal for headshots.
+
+LANDSCAPE PRESETS (5):
+6. "Vibrant Nature" - Boosts greens and blues. Saturation +25,
+   vibrance +30, dehaze +15. Makes nature pop.
+
+7. "Sunset Fire" - Intensifies warm tones. Temperature +15,
+   boosts oranges/reds in HSL. Dramatic sunsets.
+
+8. "Moody Landscape" - Dark, cinematic. Lowers exposure -0.5,
+   increases contrast, desaturates slightly. Dramatic skies.
+
+9. "B&W Drama" - High contrast black and white. Converts to B&W,
+   boosts clarity +30, increases contrast +25. Powerful.
+
+10. "Coastal Calm" - Cool blues and greens. Temperature -10,
+    boosts blues in HSL, softens highlights. Beach/ocean scenes.
+
+WEDDING PRESETS (5):
+11. "Timeless Wedding" - Soft, romantic. Warm highlights, cool shadows,
+    lifted blacks, gentle contrast. Classic wedding look.
+
+12. "Rustic Love" - Earthy, warm. Browns and greens enhanced,
+    slight fade. Barn/ outdoor weddings.
+
+13. "Glam Reception" - Rich, vibrant. Boosts colors, increases
+    contrast. Dance floor and reception shots.
+
+14. "Bright & Airy" - Light, clean. Lifted exposure, whites +30,
+    soft feel. Modern wedding blogs style.
+
+15. "Candlelight" - Warm, intimate. Temperature +20, reduces noise,
+    soft glow. Ceremony and candlelit moments.
+
+INSTAGRAM PRESETS (5):
+16. "IG Bright" - Clean, white background feel. High exposure,
+    lifted shadows. Flat lay and product shots.
+
+17. "IG Warm" - Cozy, warm tones. Perfect for food, lifestyle,
+    and travel content. Temperature +15.
+
+18. "IG Cool" - Modern, minimal. Blue undertones, clean whites.
+    Architecture and minimalist content.
+
+19. "IG Film" - Vintage film look. Grain +20, faded blacks,
+    green/yellow shift. Retro aesthetic.
+
+20. "IG Pop" - High saturation, high contrast. Bold, eye-catching
+    colors. Travel and adventure content.
+
+BONUS TRAVEL PRESETS (5):
+21. "Tropical Paradise" - Boosts blues and greens. Palm trees,
+    beaches, ocean scenes. Vibrant and dreamy.
+
+22. "Urban Explorer" - Moody, gritty. Boosts blacks, adds texture.
+    City streets and architecture.
+
+23. "Desert Gold" - Warm, earthy. Boosts oranges and yellows.
+    Desert landscapes and sunset scenes.
+
+24. "Mountain Air" - Crisp, cool. Increases clarity, dehaze.
+    Sharp mountain and forest scenes.
+
+25. "Street Photography" - High contrast B&W. Dramatic shadows,
+    enhanced texture. Urban storytelling.
+
+───────────────────────────────────────────────────────────────────
+📥 INSTALLATION GUIDE
+───────────────────────────────────────────────────────────────────
+
+LIGHTROOM CLASSIC:
+1. Open Lightroom Classic
+2. Go to Develop Module
+3. Click Import on Presets panel
+4. Navigate to downloaded folder
+5. Select all .xmp files
+6. Click Import
+
+LIGHTROOM CC (Mobile):
+1. Download preset .DNG files
+2. Open Lightroom Mobile
+3. Import the DNG files as photos
+4. Open each DNG file
+5. Tap "..." → "Create Preset"
+6. Name and save each preset
+
+LIGHTROOM WEB:
+1. Open any photo in Edit mode
+2. Go to Presets panel
+3. Click "Import Presets"
+4. Upload .xmp files
+
+APPLYING PRESETS:
+1. Open any photo in Develop
+2. Click preset name in Presets panel
+3. Adjust exposure/white balance if needed
+4. Fine-tune to taste
+
+───────────────────────────────────────────────────────────────────
+PRO TIPS
+───────────────────────────────────────────────────────────────────
+
+1. PRESETS ARE STARTING POINTS - adjust exposure and white balance
+   first for each specific photo.
+
+2. BATCH EDIT - select multiple photos, apply preset to first,
+   then sync settings to rest.
+
+3. CREATE VARIATIONS - apply preset, tweak, save as new preset
+   for your personal style.
+
+4. SHOOT IN RAW - presets work best with RAW files for max
+   editing flexibility.
+
+───────────────────────────────────────────────────────────────────
+LICENSE: Lifetime use. Personal and commercial (your photography).
+Do not resell or redistribute as presets.
+SUPPORT: erreny928@gmail.com
+═══════════════════════════════════════════════════════════════════
+© 2026 Digital Store Pro. All rights reserved.
+═══════════════════════════════════════════════════════════════════
